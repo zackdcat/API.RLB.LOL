@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<!-- META -->
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<meta name="description" content="The official RLB.LOL API. Access leaderboard, user, token, and statistics data.">
+
+	<link rel="canonical" href="<%= baseUrl %>">
+	<link rel="icon" href="<%= baseUrl %>/images/favicon.ico">
+
+	<meta name="application-name" content="RLB.LOL API">
+	<meta name="mobile-web-app-capable" content="yes">
+	<meta name="apple-mobile-web-app-capable" content="yes">
+	<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+	<meta name="keywords" content="RLB, RLB.LOL, API, leaderboard, tokens, users, statistics">
+	<meta name="robots" content="index, follow">
+	<meta name="author" content="zackdcat">
+	<meta property="og:site_name" content="RLB.LOL API">
+
+	<!-- OPEN GRAPH -->
+	<meta property="og:title" content="RLB.LOL API">
+	<meta property="og:description" content="The official API for RLB.LOL. Access leaderboard, user, token, and statistics data.">
+	<meta property="og:url" content="<%= baseUrl %>">
+	<meta property="og:type" content="website">
+	<meta property="og:image" content="<%= baseUrl %>/images/preview.png">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta property="og:image:type" content="image/png">
+	<meta property="og:image:alt" content="RLB.LOL API">
+
+	<!-- TWITTER -->
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="RLB.LOL API">
+	<meta name="twitter:description" content="The official API for RLB.LOL. Access leaderboard, user, token, and statistics data.">
+	<meta name="twitter:image" content="<%= baseUrl %>/images/preview.png">
+	<meta name="twitter:url" content="<%= baseUrl %>">
+	<meta name="theme-color" content="#7cff00">
+
+	<!-- LINKS -->
+	<link rel="stylesheet" href="/stylesheets/style.css">
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+	<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@100..900&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@100..800&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Cascadia+Code:ital,wght@0,200..700;1,200..700&display=swap" rel="stylesheet">
+
+	<link rel="icon" href="/images/favicon.ico">
+<body>
+
+    <!-- TITLE -->
+    <a href="/">
+        <h1 class="Logo">
+            <span class="logo-api">API</span><span class="logo-dot">.</span><span class="logo-rlb">RLB</span><span class="logo-dot">.</span><span class="logo-lol">LOL</span>
+        </h1>
+    </a>
+
+	<!-- MAIN SITE -->
+	<a href="https://rlb.lol">
+		<span class="main-site">Main Site</span>
+	</a>
+
+    <!-- APIS -->
+    <div class="container">
+        <div>
+            <span class="api-method">GET</span>
+            <span class="api-endpoint">/leaderboard</span>
+            <p class="api-description">
+                Get the current RLB leaderboard.
+            </p>
+        </div>
+        <div>
+            <span class="api-method">GET</span>
+            <span class="api-endpoint">/user/count</span>
+            <p class="api-description">
+                Get the total number of registered users.
+            </p>
+        </div>
+        <div>
+            <span class="api-method">GET</span>
+            <span class="api-endpoint">/user/:username</span>
+            <p class="api-description">
+                Get public information about a user.
+            </p>
+        </div>
+        <div>
+            <span class="api-method">GET</span>
+            <span class="api-endpoint">/token/price</span>
+            <p class="api-description">
+                Get the current token price.
+            </p>
+        </div>
+        <div>
+            <span class="api-method">GET</span>
+            <span class="api-endpoint">/token/total</span>
+            <p class="api-description">
+                Get the total number of tokens.
+            </p>
+        </div>
+    </div>
+</body>
+</html>
